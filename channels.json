@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T15:28:16.104997Z",
+  "updatedAt": "2026-11-29T15:29:44.860271Z",
   "channels": [
     {
       "id": "00sReplay.us",
@@ -405,7 +405,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8",
       "logoUrl": "https://i.imgur.com/im3g7T2.png",
       "category": "general",
-      "language": "kik",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -477,7 +477,7 @@
       "streamUrl": "https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -849,7 +849,7 @@
       "streamUrl": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
       "category": "news",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -1029,7 +1029,7 @@
       "streamUrl": "https://acheloostv.streamings.gr/live/stream/index.m3u8",
       "logoUrl": "https://i.imgur.com/5SVMxcu.png",
       "category": "general",
-      "language": "eng",
+      "language": "ell",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -1353,7 +1353,7 @@
       "streamUrl": "https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/xFm2co6.png",
       "category": "kids",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -1368,7 +1368,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "AlabamaWeatherNetwork.us",
@@ -1401,7 +1401,7 @@
       "streamUrl": "http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/TMg4Kxi.png",
       "category": "general",
-      "language": "sqi",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -1449,7 +1449,7 @@
       "streamUrl": "https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
       "category": "movies",
-      "language": "fre",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -1569,7 +1569,7 @@
       "streamUrl": "http://212.70.131.37:8000/play/a05k",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
       "category": "movies",
-      "language": "ukr",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
       "enabled": true
@@ -1596,7 +1596,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "AmericasNextTopModel.us",
@@ -1629,7 +1629,7 @@
       "streamUrl": "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
       "logoUrl": null,
       "category": "news",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -1737,7 +1737,7 @@
       "streamUrl": "https://janya-digimix.akamaized.net/vglive-sk-904559/africa/ngrp:angelafrica_all/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/qKLEGU7.png",
       "category": "religious",
-      "language": "heb",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "sat.tv",
       "enabled": true
@@ -1761,7 +1761,7 @@
       "streamUrl": "https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8",
       "logoUrl": null,
       "category": "outdoor",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -1785,7 +1785,7 @@
       "streamUrl": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
       "logoUrl": "https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png",
       "category": "animation",
-      "language": "ind",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "clickthecity.com",
       "enabled": true
@@ -1857,7 +1857,7 @@
       "streamUrl": "http://115.42.65.142:9981/stream/channelid/1273966657",
       "logoUrl": "https://i.imgur.com/ICSA4W6.png",
       "category": "general",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -1893,7 +1893,7 @@
       "streamUrl": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
       "logoUrl": "https://i.imgur.com/ekF5cAi.png",
       "category": "kids",
-      "language": "rus",
+      "language": "uzb",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2097,7 +2097,7 @@
       "streamUrl": "https://atomic.streamnet.ro/atomictv.m3u8",
       "logoUrl": "https://i.imgur.com/O4uI0Uy.png",
       "category": "music",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2145,7 +2145,7 @@
       "streamUrl": "https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8",
       "logoUrl": "https://i.imgur.com/4SPOVN7.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2157,7 +2157,7 @@
       "streamUrl": "https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2169,7 +2169,7 @@
       "streamUrl": "http://124.109.47.101/hls/stream1.m3u8",
       "logoUrl": "https://i.imgur.com/GfWLn3O.jpg",
       "category": "general",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2241,7 +2241,7 @@
       "streamUrl": "https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
       "category": "kids,animation,series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -2325,7 +2325,7 @@
       "streamUrl": "http://85.14.32.26:8800/udp/239.100.10.17:5000",
       "logoUrl": "https://i.imgur.com/Peo1QiZ.png",
       "category": "movies",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -2337,7 +2337,7 @@
       "streamUrl": "http://85.11.144.9:4222/AXN",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
       "category": "movies",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -2361,7 +2361,7 @@
       "streamUrl": "http://85.14.32.26:8800/udp/239.100.10.18:5000",
       "logoUrl": "https://i.imgur.com/47IKxmt.png",
       "category": "entertainment",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -2385,7 +2385,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
       "logoUrl": "https://i.imgur.com/WxLHBwu.png",
       "category": "kids",
-      "language": "heb",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
       "enabled": false
@@ -2409,7 +2409,7 @@
       "streamUrl": "http://38.44.109.41:8003/play/a0eh",
       "logoUrl": "https://i.imgur.com/4BDJ5FT.png",
       "category": "kids",
-      "language": "heb",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "digiturk.com.tr",
       "enabled": false
@@ -2565,7 +2565,7 @@
       "streamUrl": "http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/nGSsUd4.png",
       "category": "documentary",
-      "language": "cze",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -2577,10 +2577,10 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8",
       "logoUrl": "https://i.imgur.com/UBoBYUI.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "BBCFood.us",
@@ -2649,7 +2649,7 @@
       "streamUrl": "https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.mpd",
       "logoUrl": "https://dtil.tmsimg.com/assets/s158142_ld_h15_aa.png?lock=720x540",
       "category": "news",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -3081,7 +3081,7 @@
       "streamUrl": "https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6486e8984cfc2c0008b6844e/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -3153,7 +3153,7 @@
       "streamUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/BP7tY6F.png",
       "category": "news",
-      "language": "rus",
+      "language": "bel",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -3177,7 +3177,7 @@
       "streamUrl": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5",
       "logoUrl": "https://i.imgur.com/1Xzxsgl.png",
       "category": "news",
-      "language": "eng",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "rtmklik.rtm.gov.my",
       "enabled": true
@@ -3357,7 +3357,7 @@
       "streamUrl": "https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
       "logoUrl": "https://i.imgur.com/Kq9WKZg.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -3477,7 +3477,7 @@
       "streamUrl": "https://stream.ottlive.co.in/bharatexpress/index.m3u8",
       "logoUrl": "https://bharatexpress.com/wp-content/themes/newstrackcms/images/bharat-express-new-logo.png",
       "category": "news",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -3729,7 +3729,7 @@
       "streamUrl": "https://livestream2.bokradio.co.za/hls/Bok5c.m3u8",
       "logoUrl": "https://i.imgur.com/mcNjuuO.png",
       "category": "music",
-      "language": "eng",
+      "language": "afr",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -3969,7 +3969,7 @@
       "streamUrl": "https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/65cba73611ced700082123bc/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -3993,7 +3993,7 @@
       "streamUrl": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
       "logoUrl": "https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info",
       "category": "documentary,news",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -4017,7 +4017,7 @@
       "streamUrl": "https://btmug.zerocdn.org/hls/stream.m3u8",
       "logoUrl": "https://i.imgur.com/NUvA2jf.png",
       "category": "general",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -4065,7 +4065,7 @@
       "streamUrl": "https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6964b982ca459f9b939da8e6/colorLogoPNG_1770900947317.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -5061,7 +5061,7 @@
       "streamUrl": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png",
       "category": "news",
-      "language": "eng",
+      "language": "ara",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -5145,7 +5145,7 @@
       "streamUrl": "https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -5337,7 +5337,7 @@
       "streamUrl": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
       "logoUrl": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png",
       "category": "movies",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -5361,7 +5361,7 @@
       "streamUrl": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
       "category": "movies",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "directv.com.uy",
       "enabled": true
@@ -5469,7 +5469,7 @@
       "streamUrl": "http://163.61.227.29:8000/play/a02r/index.m3u8",
       "logoUrl": "https://i.imgur.com/U5BdY2g.png",
       "category": "news",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -5829,7 +5829,7 @@
       "streamUrl": "https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8",
       "logoUrl": "https://i.imgur.com/2fGhl7q.png",
       "category": "general",
-      "language": "eng",
+      "language": "pam",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -5841,7 +5841,7 @@
       "streamUrl": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
       "logoUrl": "https://i.imgur.com/MyiA92q.png",
       "category": "music",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "chaines-tv.orange.fr",
       "enabled": false
@@ -5985,7 +5985,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8",
       "logoUrl": "https://i.imgur.com/ewHBokK.jpg",
       "category": "general",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -6141,7 +6141,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8",
       "logoUrl": "https://i.imgur.com/9y6TtjF.png",
       "category": "comedy",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -6153,7 +6153,7 @@
       "streamUrl": "https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png",
       "category": "comedy",
-      "language": "fin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -6369,7 +6369,7 @@
       "streamUrl": "https://jmp2.uk/plu-693ae5660eedebc8d5db6579.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/693ae5660eedebc8d5db6579/colorLogoPNG_1770039249880.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -6537,7 +6537,7 @@
       "streamUrl": "https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8",
       "logoUrl": "https://i.imgur.com/2FlIQUO.png",
       "category": "animation",
-      "language": "eng",
+      "language": "jap",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -6597,7 +6597,7 @@
       "streamUrl": "https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -6765,7 +6765,7 @@
       "streamUrl": "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/gJ9eMaG.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -7173,7 +7173,7 @@
       "streamUrl": "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
       "logoUrl": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png",
       "category": "sports",
-      "language": "bho",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -7185,7 +7185,7 @@
       "streamUrl": "https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s142808_ld_h9_aa.png?lock=720x540",
       "category": "general",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": false
@@ -7245,7 +7245,7 @@
       "streamUrl": "https://183.giatvcdn.com/giatvplayout7/giatv-211474/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/6lvQ3Xz.png",
       "category": "general",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -7269,7 +7269,7 @@
       "streamUrl": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
       "logoUrl": "https://i.imgur.com/s3h67hx.png",
       "category": "music",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "sky.com",
       "enabled": true
@@ -7425,7 +7425,7 @@
       "streamUrl": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/VZhag2x.png",
       "category": "news",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -7473,7 +7473,7 @@
       "streamUrl": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
       "category": "kids",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "programtv.onet.pl",
       "enabled": true
@@ -7488,7 +7488,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "DisneyJunior.us",
@@ -7533,7 +7533,7 @@
       "streamUrl": "https://stream.diyatvinc.com/diya.m3u8",
       "logoUrl": "https://i.imgur.com/1fC7tqH.png",
       "category": "general",
-      "language": "hin",
+      "language": "pan",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -7749,7 +7749,7 @@
       "streamUrl": "https://jmp2.uk/plu-62bdad934d73d50007a82472.m3u8",
       "logoUrl": "https://i.imgur.com/JIqJQQM.png",
       "category": "series",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -7773,7 +7773,7 @@
       "streamUrl": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758",
       "logoUrl": "https://i.imgur.com/pX4U9OG.png",
       "category": "documentary",
-      "language": "rus",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "cgates.lt",
       "enabled": false
@@ -7881,7 +7881,7 @@
       "streamUrl": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8",
       "logoUrl": "https://i.imgur.com/XRUDhqQ.png",
       "category": "religious",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -7893,7 +7893,7 @@
       "streamUrl": "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8",
       "logoUrl": "https://i.imgur.com/mZnH8ep.png",
       "category": "animation",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "maxstream.tv",
       "enabled": false
@@ -8025,7 +8025,7 @@
       "streamUrl": "https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/dtrTfZC.png",
       "category": "news",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8049,7 +8049,7 @@
       "streamUrl": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
       "logoUrl": "https://i.imgur.com/MNKkgfa.png",
       "category": "news",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "anteltv.com.uy",
       "enabled": true
@@ -8088,7 +8088,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "EBNTV.ke",
@@ -8121,7 +8121,7 @@
       "streamUrl": "https://streams.prd.commavservices.eu/live/ebs/index.m3u8",
       "logoUrl": "https://i.imgur.com/DIIRPNN.png",
       "category": "legislative",
-      "language": "spa",
+      "language": "slv",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8133,7 +8133,7 @@
       "streamUrl": "https://rpn.bozztv.com/ebstv/ebstv/index.m3u8",
       "logoUrl": "https://i.imgur.com/zqbK2IB.png",
       "category": "culture",
-      "language": "eng",
+      "language": "amh",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8157,7 +8157,7 @@
       "streamUrl": "https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8",
       "logoUrl": "https://i.imgur.com/7V012zQ.png",
       "category": "legislative",
-      "language": "spa",
+      "language": "slv",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8181,7 +8181,7 @@
       "streamUrl": "https://eu.streamjo.com/eetlive/eettv.m3u8",
       "logoUrl": "https://i.imgur.com/rntSEDZ.png",
       "category": "culture",
-      "language": "eng",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8337,7 +8337,7 @@
       "streamUrl": "http://82.78.243.219:45739/play/a01p/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Epic-Drama-TV.jpg/960px-Epic-Drama-TV.jpg",
       "category": "series",
-      "language": "ukr",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -8349,7 +8349,7 @@
       "streamUrl": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVSR.png?lock=720x540",
       "category": "kids",
-      "language": "hin",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -8361,7 +8361,7 @@
       "streamUrl": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf",
       "logoUrl": "https://dtil.tmsimg.com/assets/GNLZZGG0032DV5H.png?lock=720x540",
       "category": "entertainment",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -8373,7 +8373,7 @@
       "streamUrl": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
       "logoUrl": "https://i.imgur.com/bTR0Huw.png",
       "category": "general",
-      "language": "eng",
+      "language": "ara",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8481,7 +8481,7 @@
       "streamUrl": "https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8541,7 +8541,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8",
       "logoUrl": "https://i.imgur.com/VIpQJxL.png",
       "category": "comedy",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -8661,7 +8661,7 @@
       "streamUrl": "https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Taqj4yi.png",
       "category": "lifestyle",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": true
@@ -8733,7 +8733,7 @@
       "streamUrl": "https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/a9ZtP17.png",
       "category": "sports",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": true
@@ -8901,7 +8901,7 @@
       "streamUrl": "https://jmp2.uk/plu-66997e8d3a4ad20008e50be9.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg",
       "category": "sports",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -8925,7 +8925,7 @@
       "streamUrl": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
       "logoUrl": "https://i.imgur.com/mRsnztA.png",
       "category": "sports",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": true
@@ -8949,7 +8949,7 @@
       "streamUrl": "https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/nRiApdI.png",
       "category": "general",
-      "language": "eng",
+      "language": "tgl",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8973,7 +8973,7 @@
       "streamUrl": "http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
       "category": "movies",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8985,7 +8985,7 @@
       "streamUrl": "https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
       "category": "movies",
-      "language": "cze",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -8997,7 +8997,7 @@
       "streamUrl": "https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
       "category": "movies",
-      "language": "rus",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9009,7 +9009,7 @@
       "streamUrl": "https://webtvstream.bhtelecom.ba/filmbox_premium.m3u8",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
       "category": "movies",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9021,7 +9021,7 @@
       "streamUrl": "https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
       "category": "movies",
-      "language": "eng",
+      "language": "hun",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9033,7 +9033,7 @@
       "streamUrl": "http://213.91.179.28:8000/play/a06i",
       "logoUrl": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
       "category": "movies",
-      "language": "cze",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9045,7 +9045,7 @@
       "streamUrl": "https://dvu7aia8rjlfm.cloudfront.net/master.m3u8",
       "logoUrl": "https://i.imgur.com/3wqeGXM.png",
       "category": "animation",
-      "language": "eng",
+      "language": "jap",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -9165,7 +9165,7 @@
       "streamUrl": "https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png",
       "category": "culture",
-      "language": "mal",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9621,7 +9621,7 @@
       "streamUrl": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115121417365d361fa7f9",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -9693,7 +9693,7 @@
       "streamUrl": "https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/GEIwYUb.png",
       "category": "religious",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -9921,7 +9921,7 @@
       "streamUrl": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/tS7Ub7i.png",
       "category": "sports",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -9993,7 +9993,7 @@
       "streamUrl": "https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8",
       "logoUrl": "https://i.imgur.com/EO6cYUI.png",
       "category": "religious",
-      "language": "pan",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -10101,7 +10101,7 @@
       "streamUrl": "https://livecdn.live247stream.com/grace/tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/QSaZPJ4.png",
       "category": "religious",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -10125,7 +10125,7 @@
       "streamUrl": "https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8",
       "logoUrl": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Great%20Commission%20TV.jpeg",
       "category": "general",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -10209,7 +10209,7 @@
       "streamUrl": "https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/wFqhK3p.png",
       "category": "movies",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -10245,7 +10245,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8",
       "logoUrl": "https://i.imgur.com/CSCZW6L.png",
       "category": "general",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -10293,7 +10293,7 @@
       "streamUrl": "https://jk3lzqq4lw79-hls-live.5centscdn.com/gugudde/c9a1fdac6e082dd89e7173244f34d7b3.sdp/chunks.m3u8",
       "logoUrl": "https://i.imgur.com/XEakc6Q.png",
       "category": "religious",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -10368,7 +10368,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "HallmarkMoviesMore.us",
@@ -10464,7 +10464,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "HasbroLegends.us",
@@ -10701,7 +10701,7 @@
       "streamUrl": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540",
       "category": "documentary",
-      "language": "hin",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -10749,7 +10749,7 @@
       "streamUrl": "https://livefta.malimarcdn.com/ftaedge00/cvabroadcasting.stream/playlist.m3u8",
       "logoUrl": "https://yt3.googleusercontent.com/aj3kdBQTgfxP-bDnleou4m1ykjPRFexvfTZZuvWlNc75Hn9-NTqXYEdEJ_KOcTSsbKj24K1B9BM=s512-c-k-c0x00ffffff-no-rj",
       "category": "culture",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -10809,7 +10809,7 @@
       "streamUrl": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/MaLNfJG.png",
       "category": "religious",
-      "language": "eng",
+      "language": "afr",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11013,7 +11013,7 @@
       "streamUrl": "https://ktismaservers.in:3349/live/hosannatvlive.m3u8",
       "logoUrl": "https://i.imgur.com/VYorU1L.png",
       "category": "religious",
-      "language": "hin",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11037,7 +11037,7 @@
       "streamUrl": "https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11073,7 +11073,7 @@
       "streamUrl": "https://live.castmaxcloud.com/live/hstv.m3u8",
       "logoUrl": "https://ibb.co/Ng5nkX6F",
       "category": "",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11169,7 +11169,7 @@
       "streamUrl": "http://138.68.138.119:8080/live/5a8993709ea19/index.m3u8",
       "logoUrl": "https://i.imgur.com/hkV51ij.png",
       "category": "religious",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11181,7 +11181,7 @@
       "streamUrl": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8",
       "logoUrl": "https://i.imgur.com/eKy2ocd.png",
       "category": "religious",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11193,7 +11193,7 @@
       "streamUrl": "https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
       "logoUrl": "https://i.imgur.com/R6jWcqz.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -11205,7 +11205,7 @@
       "streamUrl": "https://jmp2.uk/plu-5ce40f42ba7f7f5ea9518fe1.m3u8",
       "logoUrl": "https://i.imgur.com/F8GBYq3.png",
       "category": "series",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -11349,7 +11349,7 @@
       "streamUrl": "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8",
       "logoUrl": "https://i.imgur.com/6cKju6d.png",
       "category": "religious",
-      "language": "eng",
+      "language": "tgl",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -11841,7 +11841,7 @@
       "streamUrl": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/SqyXtgK.png",
       "category": "general",
-      "language": "rus",
+      "language": "kaz",
       "hasSubtitles": false,
       "epgSource": "galamtv.kz",
       "enabled": true
@@ -11865,7 +11865,7 @@
       "streamUrl": "http://212.5.144.156:8080/jimjam/index.m3u8",
       "logoUrl": "https://i.imgur.com/ODhkYyx.png",
       "category": "kids",
-      "language": "heb",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -11901,7 +11901,7 @@
       "streamUrl": "https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/KHuKQQL.png",
       "category": "music",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -12033,7 +12033,7 @@
       "streamUrl": "https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8",
       "logoUrl": "https://i.ibb.co/KzQzd3Tw/kantipurmaxhd.png",
       "category": "movies",
-      "language": "mai",
+      "language": "nep",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -12045,7 +12045,7 @@
       "streamUrl": "https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8",
       "logoUrl": "https://i.imgur.com/HEVo2Gc.png",
       "category": "general",
-      "language": "mai",
+      "language": "nep",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -12129,7 +12129,7 @@
       "streamUrl": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
       "logoUrl": "https://i.imgur.com/PsYPzNc.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "kin",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -12225,7 +12225,7 @@
       "streamUrl": "https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -12285,7 +12285,7 @@
       "streamUrl": "http://103.250.28.74:8000/play/a04m/index.m3u8",
       "logoUrl": "https://i.imgur.com/mJWBVH1.png",
       "category": "kids",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -12297,7 +12297,7 @@
       "streamUrl": "https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd",
       "logoUrl": "https://i.imgur.com/qJSvxE2.png",
       "category": "kids",
-      "language": "lit",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "cgates.lt",
       "enabled": false
@@ -12357,7 +12357,7 @@
       "streamUrl": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
       "logoUrl": "https://i.imgur.com/zWcUAdb.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "maxstream.tv",
       "enabled": true
@@ -12513,10 +12513,10 @@
       "streamUrl": "https://channels.ad-ug.com/live/ch03/index.m3u8",
       "logoUrl": "https://i.imgur.com/8c9Uqks.jpeg",
       "category": "general",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "KSCE381.us",
@@ -12921,7 +12921,7 @@
       "streamUrl": "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": false
@@ -13041,7 +13041,7 @@
       "streamUrl": "https://cdn.vegasplus.us/vegas/lac/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/q3UToRM.png",
       "category": "travel",
-      "language": "eng",
+      "language": "tgl",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -13173,7 +13173,7 @@
       "streamUrl": "https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8",
       "logoUrl": "https://i.imgur.com/7j8Lnog.png",
       "category": "general",
-      "language": "eng",
+      "language": "yue",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -13197,7 +13197,7 @@
       "streamUrl": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
       "logoUrl": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
       "category": "outdoor",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "dsmart.com.tr",
       "enabled": true
@@ -13233,7 +13233,7 @@
       "streamUrl": "https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/RBcD49X.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": false
@@ -13281,7 +13281,7 @@
       "streamUrl": "http://103.250.28.74:8000/play/a02j/index.m3u8",
       "logoUrl": "https://i.ibb.co/zhbLf04g/LTN-Family.png",
       "category": "family",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -13461,10 +13461,10 @@
       "streamUrl": "https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8",
       "logoUrl": "https://i.imgur.com/wdfdKvC.png",
       "category": "religious",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "MajestadTV.us",
@@ -13509,7 +13509,7 @@
       "streamUrl": "https://stream.kaztrk.kz/regional/mangystautv/index.m3u8",
       "logoUrl": "https://i.imgur.com/9JfLseu.png",
       "category": "general",
-      "language": "rus",
+      "language": "kaz",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -13521,7 +13521,7 @@
       "streamUrl": "https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/678f88bb272ded16b1558c5e/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -13593,7 +13593,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8",
       "logoUrl": "https://i.imgur.com/5Qcwpg5.jpg",
       "category": "general",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -13713,7 +13713,7 @@
       "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
       "logoUrl": "https://i.imgur.com/TTAGFHG.png",
       "category": "movies",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "elcinema.com",
       "enabled": true
@@ -13893,7 +13893,7 @@
       "streamUrl": "https://mmtvs.exliatycl.online/mchannel/stream.m3u8",
       "logoUrl": "https://i.imgur.com/6PcdTZ2.png",
       "category": "entertainment",
-      "language": "mya",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -13965,7 +13965,7 @@
       "streamUrl": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd",
       "logoUrl": "https://i.imgur.com/ppxUDxB.png",
       "category": "entertainment",
-      "language": "mal",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "mewatch.sg",
       "enabled": true
@@ -14097,7 +14097,7 @@
       "streamUrl": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/xBlYirh.jpeg",
       "category": "general",
-      "language": "eng",
+      "language": "tgl",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14397,7 +14397,7 @@
       "streamUrl": "http://live.greektv.ca/hls1/greektv.m3u8",
       "logoUrl": "https://i.imgur.com/Y5YnUit.png",
       "category": "culture",
-      "language": "eng",
+      "language": "ell",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14577,7 +14577,7 @@
       "streamUrl": "https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/0sfk3yp.png",
       "category": "movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14613,7 +14613,7 @@
       "streamUrl": "https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "fra",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14661,7 +14661,7 @@
       "streamUrl": "https://jmp2.uk/plu-545943f1c9f133a519bbac92.m3u8",
       "logoUrl": "https://i.imgur.com/2LSdcga.png",
       "category": "series",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14685,7 +14685,7 @@
       "streamUrl": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/bYiRfAg.png",
       "category": "religious",
-      "language": "deu",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "sky.com",
       "enabled": true
@@ -14697,7 +14697,7 @@
       "streamUrl": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/aVts0sz.png",
       "category": "religious",
-      "language": "deu",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14709,7 +14709,7 @@
       "streamUrl": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/lmVeQQX.png",
       "category": "religious",
-      "language": "urd",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14721,7 +14721,7 @@
       "streamUrl": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/9Cobb2i.png",
       "category": "religious",
-      "language": "urd",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14733,7 +14733,7 @@
       "streamUrl": "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/nhCNPJI.png",
       "category": "religious",
-      "language": "ind",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14745,7 +14745,7 @@
       "streamUrl": "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/3Nl8Tpu.png",
       "category": "religious",
-      "language": "mal",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14793,7 +14793,7 @@
       "streamUrl": "https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8",
       "logoUrl": "https://i.imgur.com/AOaZmlS.png",
       "category": "music",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14805,7 +14805,7 @@
       "streamUrl": "https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8",
       "logoUrl": "https://i.imgur.com/y29cMbx.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14817,7 +14817,7 @@
       "streamUrl": "https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
       "category": "music",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14829,7 +14829,7 @@
       "streamUrl": "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
       "logoUrl": "https://i.imgur.com/dD7WbQC.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14853,7 +14853,7 @@
       "streamUrl": "https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/61c0909b872c650008ed42e4/colorLogoPNG.png",
       "category": "entertainment",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14913,7 +14913,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/5fab088b3279760007d4e4fd/colorLogoPNG_1764875981566.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14925,7 +14925,7 @@
       "streamUrl": "https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -14937,7 +14937,7 @@
       "streamUrl": "https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8",
       "logoUrl": "https://i.imgur.com/GIKkbjT.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -14961,7 +14961,7 @@
       "streamUrl": "https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8",
       "logoUrl": "https://i.imgur.com/s1Rlj2a.png",
       "category": "entertainment",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -15021,7 +15021,7 @@
       "streamUrl": "http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN",
       "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyN14NgigtUnImvVp9DqgbKY5c9Nsl-EqLkPX7PzYcl924yK77GycmSj2E&s=10",
       "category": "music",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -15069,7 +15069,7 @@
       "streamUrl": "https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8",
       "logoUrl": "https://i.imgur.com/nHVABXh.png",
       "category": "music",
-      "language": "rus",
+      "language": "kaz",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -15096,7 +15096,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "MyCinema.id",
@@ -15213,7 +15213,7 @@
       "streamUrl": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/fIi8o0C.png",
       "category": "relax",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "chaines-tv.orange.fr",
       "enabled": true
@@ -15237,7 +15237,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
       "logoUrl": "https://i.imgur.com/M8X3Kvc.png",
       "category": "animation",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -15357,7 +15357,7 @@
       "streamUrl": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/72JmyjM.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -15405,7 +15405,7 @@
       "streamUrl": "https://hls2.nbcplus.na/hls/high_nbc1.m3u8",
       "logoUrl": "https://i.imgur.com/ykQerMH.png",
       "category": "general",
-      "language": "eng",
+      "language": "afr",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -15477,10 +15477,10 @@
       "streamUrl": "https://205444.global.ssl.fastly.net/64ee8a084b935f9f8a6f8825/live_ab333a6093bc11eeb89fbd81423485b7/index.fmp4.m3u8",
       "logoUrl": "https://i.imgur.com/KNaaG5u.png",
       "category": "general",
-      "language": "eng",
+      "language": "hmo",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "NBTWorld.th",
@@ -15501,7 +15501,7 @@
       "streamUrl": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -15609,7 +15609,7 @@
       "streamUrl": "https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/7cruYvo.png",
       "category": "lifestyle",
-      "language": "hin",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -15636,7 +15636,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "NEWKMOVIES.us",
@@ -15684,7 +15684,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": "tvtv.us",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "News12Conneticut.us",
@@ -15708,7 +15708,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": "tvtv.us",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "News12LongIsland.us",
@@ -15732,7 +15732,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": "tvtv.us",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "News12NewYork.us",
@@ -15981,7 +15981,7 @@
       "streamUrl": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png",
       "category": "news,culture",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "canalplus.com",
       "enabled": true
@@ -15993,7 +15993,7 @@
       "streamUrl": "https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8",
       "logoUrl": "https://i.imgur.com/4ESi2La.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -16029,7 +16029,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8",
       "logoUrl": "https://i.imgur.com/UawxLTW.jpg",
       "category": "general",
-      "language": "kik",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -16041,7 +16041,7 @@
       "streamUrl": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
       "logoUrl": "https://i.imgur.com/E84jnP8.png",
       "category": "kids",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "tv.magenta.at",
       "enabled": true
@@ -16053,7 +16053,7 @@
       "streamUrl": "http://91.235.165.117:8001/play/a05z/index.m3u8",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318",
       "category": "kids",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "programetv.ro",
       "enabled": true
@@ -16233,7 +16233,7 @@
       "streamUrl": "https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6728d2be529ac9000830dc15/colorLogoPNG_1732110461260.png",
       "category": "movies",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -16245,7 +16245,7 @@
       "streamUrl": "https://sscsott.com/srt/noortvuk/index.m3u8",
       "logoUrl": "https://i.imgur.com/DlKgIuQ.png",
       "category": "religious",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "sky.com",
       "enabled": true
@@ -16281,7 +16281,7 @@
       "streamUrl": "https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s143633_ld_h15_aa.png?lock=720x540",
       "category": "news",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -16437,7 +16437,7 @@
       "streamUrl": "https://ntd02.akamaized.net/HD-NY/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/KCNS_logo.png",
       "category": "general",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "tvtv.us",
       "enabled": true
@@ -16509,7 +16509,7 @@
       "streamUrl": "https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/LwXNUhf.png",
       "category": "general",
-      "language": "sah",
+      "language": "rus",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -16641,7 +16641,7 @@
       "streamUrl": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3",
       "logoUrl": "https://i.imgur.com/V2jREQ5.png",
       "category": "general",
-      "language": "pan",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "rtmklik.rtm.gov.my",
       "enabled": true
@@ -16773,7 +16773,7 @@
       "streamUrl": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
       "logoUrl": "https://i.imgur.com/XsvbAWR.png",
       "category": "animation",
-      "language": "eng",
+      "language": "jap",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -16917,7 +16917,7 @@
       "streamUrl": "http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8",
       "logoUrl": "https://i.imgur.com/Kh4MWaY.png",
       "category": "outdoor",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -17517,7 +17517,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8",
       "logoUrl": "https://i.imgur.com/9kCxFqj.png",
       "category": "religious",
-      "language": "kik",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -17673,7 +17673,7 @@
       "streamUrl": "https://jmp2.uk/plu-5d767ae7b456c8cf265ce922.m3u8",
       "logoUrl": "https://i.imgur.com/N00seOn.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -17697,7 +17697,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png",
       "category": "animation",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -17709,7 +17709,7 @@
       "streamUrl": "https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png",
       "category": "animation",
-      "language": "eng",
+      "language": "jap",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -17733,7 +17733,7 @@
       "streamUrl": "https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png",
       "category": "movies",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -17841,7 +17841,7 @@
       "streamUrl": "https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8",
       "logoUrl": "https://i.imgur.com/QwEpDY9.png",
       "category": "series",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -17997,7 +17997,7 @@
       "streamUrl": "https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8",
       "logoUrl": "https://i.imgur.com/HTLo1GG.png",
       "category": "cooking,documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18057,7 +18057,7 @@
       "streamUrl": "https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/68c01afa3efb41cd9759dafb/colorLogoPNG_1770018342774.png",
       "category": "movies",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18141,7 +18141,7 @@
       "streamUrl": "https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png",
       "category": "movies",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18237,7 +18237,7 @@
       "streamUrl": "https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8",
       "logoUrl": "https://i.imgur.com/XzAbXAn.png",
       "category": "movies",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18441,7 +18441,7 @@
       "streamUrl": "https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8",
       "logoUrl": "https://i.imgur.com/YzrUL8P.png",
       "category": "series,comedy",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18453,7 +18453,7 @@
       "streamUrl": "https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/68ac5543a1ac0c90f2c8943e/colorLogoPNG_1760517341343.png",
       "category": "sports",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18477,7 +18477,7 @@
       "streamUrl": "https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8",
       "logoUrl": "https://i.imgur.com/hQwS3ui.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18693,7 +18693,7 @@
       "streamUrl": "https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/68c01732b3900870ec74766f/colorLogoPNG_1761917904777.png",
       "category": "movies,series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -18756,7 +18756,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "PokerGo.us",
@@ -18777,7 +18777,7 @@
       "streamUrl": "http://92.114.85.87:8014/play/a00d/index.m3u8",
       "logoUrl": "https://i.imgur.com/GjppUlg.png",
       "category": "kids",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "programtv.onet.pl",
       "enabled": true
@@ -18969,7 +18969,7 @@
       "streamUrl": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837",
       "category": "",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "programetv.ro",
       "enabled": true
@@ -18981,7 +18981,7 @@
       "streamUrl": "https://prudentmcdn.rixcast.com/prudentm.m3u8",
       "logoUrl": "https://i.imgur.com/DG0x4UD.png",
       "category": "news",
-      "language": "eng",
+      "language": "gom",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19041,7 +19041,7 @@
       "streamUrl": "http://103.180.240.141:8080/hls/main1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/JxEzgDP.png",
       "category": "entertainment",
-      "language": "mai",
+      "language": "nep",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19068,7 +19068,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "PursuitChannel.us",
@@ -19125,7 +19125,7 @@
       "streamUrl": "https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8",
       "logoUrl": "https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=",
       "category": "general",
-      "language": "rus",
+      "language": "kaz",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19149,7 +19149,7 @@
       "streamUrl": "https://player.qtv.gm/hls/live.stream.m3u8",
       "logoUrl": "https://i.imgur.com/ZsTuADb.png",
       "category": "general",
-      "language": "eng",
+      "language": "fuc",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19389,7 +19389,7 @@
       "streamUrl": "https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8",
       "logoUrl": "https://radiofxnet.ro/wp-content/uploads/2021/03/cropped-cropped-cropped-cropped-Radio_FX_Net_logo-1-1.png",
       "category": "music",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19461,7 +19461,7 @@
       "streamUrl": "https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Meew6eX.png",
       "category": "movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -19473,7 +19473,7 @@
       "streamUrl": "https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Meew6eX.png",
       "category": "movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -19485,7 +19485,7 @@
       "streamUrl": "https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenTVShows-1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Meew6eX.png",
       "category": "movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -19497,7 +19497,7 @@
       "streamUrl": "https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenFamily-1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Meew6eX.png",
       "category": "family,movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -19509,7 +19509,7 @@
       "streamUrl": "https://1d1b0d4cb6ae4c31985d13221795695b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6057/master.m3u8",
       "logoUrl": "https://i.imgur.com/Meew6eX.png",
       "category": "movies",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -19665,7 +19665,7 @@
       "streamUrl": "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
       "logoUrl": "https://i.postimg.cc/8c78JM28/image.png",
       "category": "sports,outdoor",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -19689,7 +19689,7 @@
       "streamUrl": "https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/65e9766eec9fda0008cb418a/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -19917,7 +19917,7 @@
       "streamUrl": "https://jmp2.uk/plu-58d947b9e420d8656ee101ab.m3u8",
       "logoUrl": "https://i.imgur.com/hM4yKMn.png",
       "category": "comedy",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -19956,7 +19956,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "RobinsonEkspeditionen.se",
@@ -20049,7 +20049,7 @@
       "streamUrl": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/aeu5zIC.png",
       "category": "documentary",
-      "language": "hin",
+      "language": "rus",
       "hasSubtitles": false,
       "epgSource": "m.tv.sms.cz",
       "enabled": true
@@ -20241,7 +20241,7 @@
       "streamUrl": "http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8",
       "logoUrl": "https://i.imgur.com/4nbGvxW.png",
       "category": "general",
-      "language": "eng",
+      "language": "kin",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -20265,7 +20265,7 @@
       "streamUrl": "https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-dvb.mpd",
       "logoUrl": "https://i.imgur.com/vrcbnBv.png",
       "category": "",
-      "language": "eng",
+      "language": "cym",
       "hasSubtitles": false,
       "epgSource": "freeview.co.uk",
       "enabled": false
@@ -20301,7 +20301,7 @@
       "streamUrl": "https://sabctretalh.cdn.mangomolo.com/lehae/smil:lehae.stream.smil/master.m3u8",
       "logoUrl": "https://i.imgur.com/YhdnZHH.png",
       "category": "news",
-      "language": "xho",
+      "language": "ssw",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -20337,7 +20337,7 @@
       "streamUrl": "https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/6512ecf63a0d700008db506a/colorLogoPNG.png",
       "category": "comedy",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -20373,7 +20373,7 @@
       "streamUrl": "https://stream.salttelevision.com/hls/stream.m3u8",
       "logoUrl": "https://i.imgur.com/AK9nE6Y.png",
       "category": "religious",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -20445,7 +20445,7 @@
       "streamUrl": "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s143760_ld_h15_aa.png?lock=720x540",
       "category": "legislative",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -20457,7 +20457,7 @@
       "streamUrl": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s143761_ld_h15_aa.png?lock=720x540",
       "category": "legislative",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -20517,7 +20517,7 @@
       "streamUrl": "https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8",
       "logoUrl": "https://i.imgur.com/NJu6oYB.png",
       "category": "religious",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -20529,7 +20529,7 @@
       "streamUrl": "https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8",
       "logoUrl": "https://i.imgur.com/NJu6oYB.png",
       "category": "religious",
-      "language": "eng",
+      "language": "som",
       "hasSubtitles": false,
       "epgSource": "mi.tv",
       "enabled": true
@@ -20577,7 +20577,7 @@
       "streamUrl": "https://webtvstream.bhtelecom.ba/sci-fi.m3u8",
       "logoUrl": "https://i.imgur.com/FPumwfg.png",
       "category": "series",
-      "language": "srp",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "tv2go.t-2.net",
       "enabled": true
@@ -20613,7 +20613,7 @@
       "streamUrl": "https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -20925,7 +20925,7 @@
       "streamUrl": "https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8",
       "logoUrl": "https://i.imgur.com/SJNDksF.png",
       "category": "general",
-      "language": "rus",
+      "language": "kaz",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -21273,7 +21273,7 @@
       "streamUrl": "http://38.96.178.205/SONYHD/index.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
       "category": "entertainment",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -21285,10 +21285,10 @@
       "streamUrl": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
       "logoUrl": "https://dtil.tmsimg.com/assets/s157973_ld_h15_aa.png?lock=720x540",
       "category": "entertainment",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "SoReal.us",
@@ -21693,7 +21693,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
       "logoUrl": "https://i.imgur.com/8cvXYiT.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -21741,7 +21741,7 @@
       "streamUrl": "https://jmp2.uk/plu-693add137e308621c051e733.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png",
       "category": "movies,series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -21765,7 +21765,7 @@
       "streamUrl": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starvijayuk.smil/playlist.m3u8",
       "logoUrl": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/698/1782289770698-h.jpg",
       "category": "entertainment",
-      "language": "eng",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -21825,7 +21825,7 @@
       "streamUrl": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
       "logoUrl": "https://i.imgur.com/nh1k5RC.png",
       "category": "music",
-      "language": "eng",
+      "language": "fra",
       "hasSubtitles": false,
       "epgSource": "chaines-tv.orange.fr",
       "enabled": true
@@ -22197,7 +22197,7 @@
       "streamUrl": "https://136044159.r.cdnsun.net/storychannel.m3u8",
       "logoUrl": "https://i.imgur.com/ZBV6xph.png",
       "category": "culture",
-      "language": "kab",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -22221,7 +22221,7 @@
       "streamUrl": "https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/bVQBF6R.png",
       "category": "sports",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -22257,7 +22257,7 @@
       "streamUrl": "http://187.102.210.46/universo/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",
       "category": "",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "directv.com.uy",
       "enabled": true
@@ -22605,7 +22605,7 @@
       "streamUrl": "https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8",
       "logoUrl": "https://i.imgur.com/fcLFYhn.png",
       "category": "travel",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -22653,7 +22653,7 @@
       "streamUrl": "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/xP7Ehn8.png",
       "category": "cooking",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -22833,7 +22833,7 @@
       "streamUrl": "https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8",
       "logoUrl": "https://i.imgur.com/xeTtup8.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "acf",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -22845,7 +22845,7 @@
       "streamUrl": "http://66.175.238.147:1935/live/myStream/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Hso9j58.png",
       "category": "general",
-      "language": "eng",
+      "language": "hat",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -22905,7 +22905,7 @@
       "streamUrl": "https://watch.haitilive.net/app/2020/telepam/index.fmp4.m3u8",
       "logoUrl": "https://i.ibb.co/xMYMyHh/telepammmm.png",
       "category": "general",
-      "language": "eng",
+      "language": "hat",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -23025,7 +23025,7 @@
       "streamUrl": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
       "logoUrl": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/terramaterwild_white.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": false
@@ -23145,7 +23145,7 @@
       "streamUrl": "https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8",
       "logoUrl": "https://i.imgur.com/dx9tt1B.png",
       "category": "series",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -23277,7 +23277,7 @@
       "streamUrl": "https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8",
       "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbjHW_j4DfsuAn4278ebtzhibMvY7KSOyow&s",
       "category": "sports",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -23289,7 +23289,7 @@
       "streamUrl": "https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/65c096d23ba51e0008305a75/colorLogoPNG.png",
       "category": "entertainment",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -23445,7 +23445,7 @@
       "streamUrl": "https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -23457,7 +23457,7 @@
       "streamUrl": "https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png",
       "category": "general",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -23553,7 +23553,7 @@
       "streamUrl": "https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/yH7n2dF.png",
       "category": "family",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -23817,7 +23817,7 @@
       "streamUrl": "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/timesnow/timesnow_master.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s144006_ld_h15_aa.png?lock=720x540",
       "category": "news",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": false
@@ -23865,7 +23865,7 @@
       "streamUrl": "https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8",
       "logoUrl": "https://i.imgur.com/iBbawJ0.png",
       "category": "music",
-      "language": "eng",
+      "language": "afr",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -24249,7 +24249,7 @@
       "streamUrl": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
       "logoUrl": "https://i.imgur.com/DLIbUMx.png",
       "category": "music",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "canalplus.com",
       "enabled": false
@@ -24261,7 +24261,7 @@
       "streamUrl": "https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/RwZ1hCN.png",
       "category": "news",
-      "language": "eng",
+      "language": "fra",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -24297,7 +24297,7 @@
       "streamUrl": "http://88.212.7.14/live/travel_xp_4k/index.m3u8",
       "logoUrl": "https://i.imgur.com/HUWEnc5.png",
       "category": "travel",
-      "language": "rus",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -24345,7 +24345,7 @@
       "streamUrl": "https://live.suricloud.com/hls/tbntv/index.m3u8",
       "logoUrl": "https://i.imgur.com/Fhl1dtY.jpg",
       "category": "culture",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -24501,7 +24501,7 @@
       "streamUrl": "https://alpha.tv.online.tm/hls/ch007.m3u8",
       "logoUrl": "https://i.imgur.com/iBBpBx4.png",
       "category": "general",
-      "language": "fra",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -24537,7 +24537,7 @@
       "streamUrl": "https://live.tv1.rw/index.m3u8",
       "logoUrl": "https://i.imgur.com/nQNOHJx.png",
       "category": "general",
-      "language": "eng",
+      "language": "kin",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -24549,7 +24549,7 @@
       "streamUrl": "https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/DeaWC1N.png",
       "category": "general",
-      "language": "eng",
+      "language": "kin",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -24585,7 +24585,7 @@
       "streamUrl": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
       "logoUrl": "https://i.imgur.com/LGEdeyJ.png",
       "category": "general",
-      "language": "zho",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -24897,7 +24897,7 @@
       "streamUrl": "http://186.219.52.187/pai_eterno/index.m3u8",
       "logoUrl": "https://i.imgur.com/iuoXchN.png",
       "category": "religious",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25389,7 +25389,7 @@
       "streamUrl": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8",
       "logoUrl": "https://i.ibb.co/Gf9VH1VN/TV-Today-Janakpur.png",
       "category": "entertainment,general",
-      "language": "mai",
+      "language": "nep",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -25425,7 +25425,7 @@
       "streamUrl": "https://stream.twoja.tv/ttv_hls/live.m3u8",
       "logoUrl": "https://i.ibb.co/vxntQD60/twojatv-hd-online.png",
       "category": "",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25593,7 +25593,7 @@
       "streamUrl": "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8",
       "logoUrl": "https://i.imgur.com/u7xDXEt.jpg",
       "category": "religious",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -25665,7 +25665,7 @@
       "streamUrl": "https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/Bch2RHc.jpg",
       "category": "news",
-      "language": "rus",
+      "language": "uzb",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25737,7 +25737,7 @@
       "streamUrl": "https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/kKGIAgv.png",
       "category": "general",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25761,7 +25761,7 @@
       "streamUrl": "https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/G7lONcu.png",
       "category": "general",
-      "language": "eng",
+      "language": "tgl",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25977,7 +25977,7 @@
       "streamUrl": "http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
       "category": "series",
-      "language": "cze",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -25989,7 +25989,7 @@
       "streamUrl": "http://176.61.157.250/TV1000/index.m3u8",
       "logoUrl": "https://i.imgur.com/io0WAkA.png",
       "category": "movies",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -26025,7 +26025,7 @@
       "streamUrl": "http://92.114.85.87:8010/play/a00a/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Viasat_True_Crime_%2820.05.2026%29.png",
       "category": "",
-      "language": "cze",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -26061,7 +26061,7 @@
       "streamUrl": "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
       "logoUrl": "https://i.imgur.com/xW9rY7s.png",
       "category": "",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -26145,7 +26145,7 @@
       "streamUrl": "https://dethich.pw/vtv1/index.m3u8",
       "logoUrl": "https://i.imgur.com/vZYlGIW.png",
       "category": "",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -26229,7 +26229,7 @@
       "streamUrl": "https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8",
       "logoUrl": "https://i.imgur.com/0N7EhuD.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -26601,7 +26601,7 @@
       "streamUrl": "https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8",
       "logoUrl": "https://images.pluto.tv/channels/62b9b63d3bbe9000073c0a2d/colorLogoPNG.png",
       "category": "series",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -26817,7 +26817,7 @@
       "streamUrl": "https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8",
       "logoUrl": "https://i.imgur.com/98kLMjj.png",
       "category": "sports",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "distro.tv",
       "enabled": true
@@ -27189,7 +27189,7 @@
       "streamUrl": "https://zainabia.livebox.co.in/ZainabiaChannelhls/channel.m3u8",
       "logoUrl": null,
       "category": "religious",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -27201,7 +27201,7 @@
       "streamUrl": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "tv.blue.ch",
       "enabled": true
@@ -27261,7 +27261,7 @@
       "streamUrl": "https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8",
       "logoUrl": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/dff3a92e-c4aa-49c4-b1b6-4a847428b8d5-width200-quality90.png",
       "category": "series",
-      "language": "spa",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "i.mjh.nz",
       "enabled": true
@@ -27300,7 +27300,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "UniversalCinema.us",
@@ -27321,7 +27321,7 @@
       "streamUrl": "http://92.114.85.87:8017/play/a004/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/16/CBeebies.svg/960px-CBeebies.svg.png",
       "category": "kids",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "programtv.onet.pl",
       "enabled": true
@@ -27393,7 +27393,7 @@
       "streamUrl": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700",
       "category": "",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "meo.pt",
       "enabled": true
@@ -27441,10 +27441,10 @@
       "streamUrl": "http://27.124.71.27/Movies_Now/index.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s147571_ld_h15_aa.png?lock=720x540",
       "category": "movies",
-      "language": "eng",
+      "language": "tam",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "Cinemax.us",
@@ -27477,7 +27477,7 @@
       "streamUrl": "http://45.171.64.30:6060/play/a032/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
       "enabled": true
@@ -27513,7 +27513,7 @@
       "streamUrl": "http://200.122.223.13:55000/play/raizal-tv-ses-6/index.m3u8",
       "logoUrl": "https://i.imgur.com/qWNSxq8.png",
       "category": "culture",
-      "language": "eng",
+      "language": "icr",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -27525,7 +27525,7 @@
       "streamUrl": "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8",
       "logoUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png",
       "category": "general",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "ontvtonight.com",
       "enabled": true
@@ -27537,7 +27537,7 @@
       "streamUrl": "http://212.5.144.156/tnt/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "category": "general",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
       "enabled": true
@@ -27549,7 +27549,7 @@
       "streamUrl": "http://45.134.141.161:2200/ARG/TNT/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "category": "",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "gatotv.com",
       "enabled": true
@@ -27561,7 +27561,7 @@
       "streamUrl": "http://168.196.127.137:6001/play/a095/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png",
       "category": "series",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "meuguia.tv",
       "enabled": false
@@ -27573,7 +27573,7 @@
       "streamUrl": "http://45.134.141.161:2200/ARG/Tooncast/index.m3u8",
       "logoUrl": "https://i.imgur.com/3yXRbQy.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "cableplus.com.uy",
       "enabled": true
@@ -27705,7 +27705,7 @@
       "streamUrl": "https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8",
       "logoUrl": "https://i.ibb.co/wwchqYk/889dc1-937ba3d8d4ed4331a668a1c544766318-mv2.png",
       "category": "religious",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -27813,7 +27813,7 @@
       "streamUrl": "http://tvsen7.aynascope.net/teennick/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
       "category": "kids",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "tvguide.com",
       "enabled": false
@@ -27837,7 +27837,7 @@
       "streamUrl": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -27921,7 +27921,7 @@
       "streamUrl": "http://213.91.179.28:8000/play/a05y",
       "logoUrl": "https://i.imgur.com/olQJgm7.png",
       "category": "sports",
-      "language": "spa",
+      "language": "slv",
       "hasSubtitles": false,
       "epgSource": "canalplus.com",
       "enabled": true
@@ -27933,7 +27933,7 @@
       "streamUrl": "http://213.91.179.28:8000/play/a04b",
       "logoUrl": "https://i.imgur.com/f56dHgR.png",
       "category": "sports",
-      "language": "spa",
+      "language": "slv",
       "hasSubtitles": false,
       "epgSource": "canalplus.com",
       "enabled": true
@@ -27981,7 +27981,7 @@
       "streamUrl": "https://freem3u.xyz/api/live/play.m3u8?vid=215",
       "logoUrl": "https://i.imgur.com/pux6WN8.png",
       "category": "cooking",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -28005,7 +28005,7 @@
       "streamUrl": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28017,7 +28017,7 @@
       "streamUrl": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": true
@@ -28029,7 +28029,7 @@
       "streamUrl": "http://213.91.179.28:8000/play/a08g",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": true
@@ -28053,7 +28053,7 @@
       "streamUrl": "http://103.148.210.190:8000/play/a0s8/index.m3u8",
       "logoUrl": "https://freem3u.xyz/static/images/global/hbo.png",
       "category": "movies",
-      "language": "eng",
+      "language": "cmn",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -28125,7 +28125,7 @@
       "streamUrl": "http://213.91.179.28:8000/play/a0c7",
       "logoUrl": "https://i.imgur.com/9MrzLb1.png",
       "category": "kids",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "melita.com",
       "enabled": true
@@ -28149,10 +28149,10 @@
       "streamUrl": "https://vmttv.dpdns.org/tv360?id=davinci-hd",
       "logoUrl": "https://i.imgur.com/iBx7K1M.png",
       "category": "education",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "maxstream.tv",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "AdultSwim.us",
@@ -28173,7 +28173,7 @@
       "streamUrl": "https://tinyurl.com/44efw2rx",
       "logoUrl": "https://freem3u.xyz/static/images/global/cinemax.png",
       "category": "movies",
-      "language": "eng",
+      "language": "cmn",
       "hasSubtitles": false,
       "epgSource": "clickthecity.com",
       "enabled": true
@@ -28245,7 +28245,7 @@
       "streamUrl": "http://125.227.210.55:1004/VideoInput/play.ts",
       "logoUrl": "https://i.imgur.com/foLICwL.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "cmn",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28353,7 +28353,7 @@
       "streamUrl": "https://tv2-stream.rtnb.bi/hls/master.m3u8",
       "logoUrl": "https://i.imgur.com/vNCVLuO.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28365,7 +28365,7 @@
       "streamUrl": "https://tv1-stream.rtnb.bi/hls/master.m3u8",
       "logoUrl": "https://i.imgur.com/xfR5P9F.png",
       "category": "general",
-      "language": "eng",
+      "language": "swa",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28377,7 +28377,7 @@
       "streamUrl": "http://92.114.85.87:8003/play/a007/index.m3u8",
       "logoUrl": "https://i.imgur.com/QEqai8a.png",
       "category": "",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "programtv.onet.pl",
       "enabled": true
@@ -28413,7 +28413,7 @@
       "streamUrl": "http://176.65.153.26:6004/play/a02s/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/T%C3%BCrksat_logo.svg/960px-T%C3%BCrksat_logo.svg.png",
       "category": "",
-      "language": "eng",
+      "language": "ara",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -28524,7 +28524,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "News24World.au",
@@ -28557,7 +28557,7 @@
       "streamUrl": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/KT4tdQs.png",
       "category": "kids",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "mi.tv",
       "enabled": true
@@ -28581,7 +28581,7 @@
       "streamUrl": "https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8",
       "logoUrl": "https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",
       "category": "music",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28593,7 +28593,7 @@
       "streamUrl": "https://s6.hopslan.com/tele5X/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
       "category": "",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": true
@@ -28665,7 +28665,7 @@
       "streamUrl": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -28833,7 +28833,7 @@
       "streamUrl": "http://45.142.104.86/stream/25/index.m3u8",
       "logoUrl": "https://i.imgur.com/2Z2EmZF.png",
       "category": "sports",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "meo.pt",
       "enabled": false
@@ -28845,7 +28845,7 @@
       "streamUrl": "http://23.237.104.106:8080/DAZN_3/index.m3u8",
       "logoUrl": "https://i.imgur.com/2rXsq2m.png",
       "category": "sports",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "meo.pt",
       "enabled": true
@@ -28989,7 +28989,7 @@
       "streamUrl": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8",
       "logoUrl": "https://antena3constanta.ro/wp-content/uploads/2025/08/ant3-logonn.jpg",
       "category": "news",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29037,7 +29037,7 @@
       "streamUrl": "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8",
       "logoUrl": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
       "category": "religious",
-      "language": "urd",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -29145,7 +29145,7 @@
       "streamUrl": "https://vs2129.vcdn.biz/781da550c3e711e56f17de33318050f9_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183395021/rsid/39f910cb-e9d4-46a0-b2fb-a12bfc104baf/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
       "logoUrl": "https://www.discomix.ro/wp-content/uploads/2023/03/Disco-Mix-1.png",
       "category": "music",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -29169,7 +29169,7 @@
       "streamUrl": "http://37.49.224.5/stream/12/index.m3u8",
       "logoUrl": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "entertainment.ie",
       "enabled": false
@@ -29181,7 +29181,7 @@
       "streamUrl": "http://37.49.224.5/stream/9/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
       "category": "science",
-      "language": "bul",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "entertainment.ie",
       "enabled": false
@@ -29217,7 +29217,7 @@
       "streamUrl": "http://90.183.52.46:4000/play/a046/index.m3u8",
       "logoUrl": "https://i.imgur.com/lf34V3Y.png",
       "category": "comedy,kids",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "sky.com",
       "enabled": true
@@ -29349,7 +29349,7 @@
       "streamUrl": "http://193.33.39.108:9009/play/a024",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
       "category": "movies",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": false
@@ -29361,7 +29361,7 @@
       "streamUrl": "http://193.33.39.108:9023/play/a01b",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
       "category": "movies",
-      "language": "eng",
+      "language": "pol",
       "hasSubtitles": false,
       "epgSource": "horizon.tv",
       "enabled": false
@@ -29373,7 +29373,7 @@
       "streamUrl": "https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8",
       "logoUrl": "https://assets.antenaplay.ro/2023/08/16/u0AuO3YCe1bdz3xSHgeK.png",
       "category": "music",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29409,7 +29409,7 @@
       "streamUrl": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png",
       "category": "cooking",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29421,7 +29421,7 @@
       "streamUrl": "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
       "category": "sports",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29481,7 +29481,7 @@
       "streamUrl": "https://vidl.youniverse.name:5050/MSTV/czech_360p/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/2RxQNm6.png",
       "category": "religious",
-      "language": "ces",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29517,7 +29517,7 @@
       "streamUrl": "https://r2.amml.in/sony-yay/live.m3u8",
       "logoUrl": "https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540",
       "category": "animation,kids",
-      "language": "kan",
+      "language": "ori",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -29541,7 +29541,7 @@
       "streamUrl": "http://45.142.104.86/stream/15/index.m3u8",
       "logoUrl": "https://i.imgur.com/OGj3qf5.png",
       "category": "sports",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "meo.pt",
       "enabled": false
@@ -29553,7 +29553,7 @@
       "streamUrl": "http://45.186.240.164:9000/stream/54/index.m3u8",
       "logoUrl": "https://i.imgur.com/yXAtmI6.png",
       "category": "general",
-      "language": "eng",
+      "language": "por",
       "hasSubtitles": false,
       "epgSource": "chaines-tv.orange.fr",
       "enabled": true
@@ -29601,7 +29601,7 @@
       "streamUrl": "http://103.165.207.108:8000/play/a00v/index.m3u8",
       "logoUrl": "https://i.imgur.com/E84jnP8.png",
       "category": "kids",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "content.astro.com.my",
       "enabled": true
@@ -29637,7 +29637,7 @@
       "streamUrl": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
       "category": "sports",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -29937,7 +29937,7 @@
       "streamUrl": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "skyperfectv.co.jp",
       "enabled": true
@@ -29961,7 +29961,7 @@
       "streamUrl": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
       "category": "kids",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "skyperfectv.co.jp",
       "enabled": true
@@ -29985,7 +29985,7 @@
       "streamUrl": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "jpn",
       "hasSubtitles": false,
       "epgSource": "skyperfectv.co.jp",
       "enabled": true
@@ -30009,7 +30009,7 @@
       "streamUrl": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Logo_SRF_info.svg/960px-Logo_SRF_info.svg.png",
       "category": "",
-      "language": "eng",
+      "language": "deu",
       "hasSubtitles": false,
       "epgSource": "teleboy.ch",
       "enabled": true
@@ -30033,7 +30033,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm",
       "logoUrl": "https://i.imgur.com/ODhkYyx.png",
       "category": "kids",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": false
@@ -30057,7 +30057,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
       "category": "movies",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -30069,7 +30069,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi2%2Fusergendxj85trnd-got.htm",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
       "category": "movies",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -30297,7 +30297,7 @@
       "streamUrl": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "animation,kids",
-      "language": "nor",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "meo.pt",
       "enabled": true
@@ -30321,7 +30321,7 @@
       "streamUrl": "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
       "logoUrl": "https://img10.hotstar.com/image/upload/sources/r1/cms/prod/8633/1786020488633-h.jpg",
       "category": "entertainment",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": false
@@ -30369,7 +30369,7 @@
       "streamUrl": "https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8",
       "logoUrl": "https://i.imgur.com/F3sH2Zt.jpeg",
       "category": "religious",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30381,7 +30381,7 @@
       "streamUrl": "https://stream.kingdommediaug.com/ktv/video.m3u8",
       "logoUrl": "https://i.imgur.com/IA8Srft.jpg",
       "category": "general",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30444,7 +30444,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "WIMNTV.pr",
@@ -30456,7 +30456,7 @@
       "language": "eng",
       "hasSubtitles": false,
       "epgSource": null,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "316Channel.sa",
@@ -30477,7 +30477,7 @@
       "streamUrl": "http://91.235.165.117:8001/play/a055/index.m3u8",
       "logoUrl": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
       "category": "movies",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30525,7 +30525,7 @@
       "streamUrl": "https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8",
       "logoUrl": "https://i.imgur.com/2bwPHgZ.png",
       "category": "general",
-      "language": "eng",
+      "language": "lug",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30537,7 +30537,7 @@
       "streamUrl": "http://91.235.165.117:8001/play/a08h/index.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
       "category": "movies",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "epg.iptvx.one",
       "enabled": true
@@ -30549,7 +30549,7 @@
       "streamUrl": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034",
       "logoUrl": "https://i.imgur.com/kL9ubfw.png",
       "category": "movies",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30573,7 +30573,7 @@
       "streamUrl": "http://antm.dynu.net:14285/rtp/232.84.1.44:8244",
       "logoUrl": "https://i.imgur.com/D2qNVZ7.png",
       "category": "movies",
-      "language": "eng",
+      "language": "ind",
       "hasSubtitles": false,
       "epgSource": "maxstream.tv",
       "enabled": true
@@ -30597,7 +30597,7 @@
       "streamUrl": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "category": "entertainment",
-      "language": "kor",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": "maxstream.tv",
       "enabled": true
@@ -30609,7 +30609,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8",
       "logoUrl": "https://i.imgur.com/bgBZgW0.png",
       "category": "entertainment",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "programetv.ro",
       "enabled": false
@@ -30633,7 +30633,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/ba/Minimax_2021.svg",
       "category": "animation,kids",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
@@ -30645,7 +30645,7 @@
       "streamUrl": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588",
       "logoUrl": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
       "category": "music",
-      "language": "eng",
+      "language": "vie",
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": true
@@ -30657,7 +30657,7 @@
       "streamUrl": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
       "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
       "category": "documentary",
-      "language": "eng",
+      "language": "ron",
       "hasSubtitles": false,
       "epgSource": "programetv.ro",
       "enabled": false
@@ -30681,7 +30681,7 @@
       "streamUrl": "http://103.175.73.12:8080/live/151/151_0.m3u8",
       "logoUrl": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/270/1782998020270-h.jpg",
       "category": "sports",
-      "language": "hin",
+      "language": "eng",
       "hasSubtitles": false,
       "epgSource": "airtelxstream.in",
       "enabled": true
@@ -30745,6 +30745,30 @@
       "hasSubtitles": false,
       "epgSource": null,
       "enabled": false
+    },
+    {
+      "id": "ACLCornholeTV.us",
+      "number": 2915,
+      "name": "ACL Cornhole TV",
+      "streamUrl": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+      "logoUrl": "https://i.imgur.com/lBIq2ZD.png",
+      "category": "sports",
+      "language": "eng",
+      "hasSubtitles": false,
+      "epgSource": "i.mjh.nz",
+      "enabled": true
+    },
+    {
+      "id": "SportsFirstTV.us",
+      "number": 2916,
+      "name": "Sports First TV",
+      "streamUrl": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+      "logoUrl": "https://i.imgur.com/Vxnwrjm.png",
+      "category": "sports",
+      "language": "eng",
+      "hasSubtitles": false,
+      "epgSource": null,
+      "enabled": true
     }
   ]
 }
